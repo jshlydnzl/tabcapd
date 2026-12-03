@@ -5,9 +5,10 @@ open. The goal is to keep your most recently used reference tabs loaded and
 unload older tabs you have marked safe to reload. Those tabs stay in the tab
 bar and reload when you return to them.
 
-Active, pinned, audible, and unapproved tabs are outside the tab budget. The
-planned Rust policy will exchange only the tab metadata it needs with a small
-browser extension. No browser integration is available yet.
+The Rust policy selects older approved tabs to unload and keeps three recent
+eligible tabs loaded by default. Active, pinned, audible, unapproved, and
+already unloaded tabs are outside the budget. The policy is tested with sample
+tab snapshots; it does not connect to or change the browser yet.
 
 ## Desktop support
 
@@ -17,9 +18,9 @@ adding the extension, and let them control Coding Mode from the browser
 toolbar without a terminal. Manual Coding Mode should remain available when
 automatic memory-pressure sensing is unavailable.
 
-## Check the scaffold
+## Checks
 
 ```bash
 cargo fmt --check
-cargo check --locked
+cargo test --locked
 ```

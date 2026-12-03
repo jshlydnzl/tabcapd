@@ -1,5 +1,4 @@
 mod native_host;
-mod policy;
 mod pressure;
 
 fn main() {
