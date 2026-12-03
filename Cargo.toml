@@ -1,0 +1,6 @@
+[package]
+name = "tabcapd"
+version = "0.1.0"
+edition = "2021"
+description = "Local browser tab budgeting for coding sessions"
+repository = "https://github.com/jshlydnzl/tabcapd"
