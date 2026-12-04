@@ -1,30 +1,20 @@
-# tabcapd
+# tabcapd — Tab Cap Daemon
 
-A local tool designed to leave more RAM available while coding with a browser
-open. The goal is to keep your most recently used reference tabs loaded and
-unload older tabs you have marked safe to reload. Those tabs stay in the tab
-bar and reload when you return to them.
+tabcapd is a local tool designed to free up RAM while you code with a browser
+open. The idea is to keep recent reference tabs loaded and unload older tabs
+you've marked safe to reload.
 
-The Rust policy selects older approved tabs to unload and keeps three recent
-eligible tabs loaded by default. Active, pinned, audible, unapproved, and
-already unloaded tabs are outside the budget. The policy is tested with sample
-tab snapshots; it does not connect to or change the browser yet.
+## Features
 
-## Browser and desktop targets
+- **Keep recent tabs ready:** The selection policy leaves the three most recently
+  used eligible tabs out of the unload list by default.
+- **Protect important tabs:** Active, pinned, audible, unapproved, and already
+  unloaded tabs are never selected.
+- **Return to tabs later:** The planned browser extension will unload selected
+  tabs without closing them, so they can reload when you return.
 
-The planned release targets Linux, macOS, and Windows. The first browser
-targets are Brave, Google Chrome, and Microsoft Edge. Firefox is also
-planned, with separate verification of its extension and local helper setup.
-Safari and mobile browsers are not currently targeted.
+The selection policy is implemented. Automatic tab unloading is not available yet.
 
-The setup should install the local helper for the current user, guide them
-through adding the extension, and let them control Coding Mode from the
-browser toolbar without a terminal. Manual Coding Mode should remain
-available when automatic memory-pressure sensing is unavailable.
+## Tech stack
 
-## Checks
-
-```bash
-cargo fmt --check
-cargo test --locked
-```
+Rust for the tab-selection policy and local helper.
