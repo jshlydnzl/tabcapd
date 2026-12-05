@@ -5,6 +5,8 @@ use std::collections::HashSet;
 pub const DEFAULT_KEEP_LOADED: usize = 3;
 
 /// One tab snapshot. Approval applies to the page shown in the current snapshot.
+#[derive(serde::Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct Tab {
     pub id: u32,
     pub last_active_ms: u64,

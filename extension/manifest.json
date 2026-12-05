@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Tabcapd",
+  "description": "Keep recent reference tabs loaded and unload older pages you've marked safe.",
+  "version": "0.1.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2bWisqSeHjkPU8HCE3xa+sjNEc7CBoeht+/l2QcpPu4u3zHHgx8UYXNx1mDRMDzAlgBiTterNaWr4ysuLz3QpuSOyfL2DBM2s/q+nY2iCKklyN6AoCe04VkvIOvVsb+1WP7f+DJ0j4R9ktqGR+IVkueYXi9gCsQIYtzn1Z76dzPgLy2p3kr1kovZDfcXG0TdoP8YkZjYGpAWokVZp4Ayw+j4sO1eFWmcID+tIR83TPDR5Nn9Y0PfbWzTUDl4gjsmDpxzJyekI7Cc0xrAhqE5d42aQY0qvN8cd66mmzUgNZh6TsjiFY9tAPC61O+WQN3Ot/zLnqhs3/Reg2V6LvFMAwIDAQAB",
+  "minimum_chrome_version": "121",
+  "incognito": "not_allowed",
+  "permissions": ["activeTab", "nativeMessaging", "storage"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "Tabcapd", "default_popup": "popup.html" }
+}

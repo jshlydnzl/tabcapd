@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tabcapd</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <h1>Coding Mode</h1>
+  <p id="status" role="status">Checking connection…</p>
+  <p id="setup" hidden>On Brave Flatpak, run <code>python3 scripts/setup_brave.py</code> from the Tabcapd folder, then reopen this popup.</p>
+  <button id="mode" disabled>Start Coding Mode</button>
+  <hr>
+  <button id="approval" disabled>Mark this page safe to unload</button>
+  <p>Only mark pages you can reload. Unsaved changes may be lost.</p>
+  <p id="feedback" role="alert" hidden></p>
+</body>
+</html>
